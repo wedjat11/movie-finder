@@ -1,0 +1,16 @@
+.movies-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 40px;
+  padding: 10px;
+  width: 100%;
+  height: 100%;
+  list-style: none;
+}
+
+.title {
+  font-size: 1.5em;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+}
